@@ -22,7 +22,7 @@ approacher is a desktop app for B2B prospecting. It runs on your own computer, w
 Claude Code:
 
 ```
-claude mcp add approacher -- npx -y github:abordy/approacher-mcp
+claude mcp add approacher -- npx -y github:approacher-io/approacher-mcp
 ```
 
 Claude Desktop, Cursor and others (`mcpServers` config):
@@ -30,7 +30,7 @@ Claude Desktop, Cursor and others (`mcpServers` config):
 ```json
 {
   "mcpServers": {
-    "approacher": { "command": "npx", "args": ["-y", "github:abordy/approacher-mcp"] }
+    "approacher": { "command": "npx", "args": ["-y", "github:approacher-io/approacher-mcp"] }
   }
 }
 ```
