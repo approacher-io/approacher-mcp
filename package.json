@@ -4,7 +4,7 @@
   "description": "MCP server for approacher: let Claude, Cursor or any MCP client run your outreach campaigns in the approacher desktop app.",
   "type": "module",
   "bin": { "approacher-mcp": "servidor.mjs" },
-  "files": ["servidor.mjs", "README.md", "LICENSE"],
+  "files": ["servidor.mjs", "README.md", "LICENSE", "glama.json"],
   "engines": { "node": ">=18" },
   "keywords": ["mcp", "model-context-protocol", "claude", "claude-code", "sales", "outreach", "prospecting", "sdr", "approacher"],
   "homepage": "https://approacher.io/en/for-claude-code/",

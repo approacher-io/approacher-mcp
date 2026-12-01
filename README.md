@@ -4,6 +4,8 @@ Let Claude Code, Claude Desktop, Cursor or any MCP client work with your [approa
 
 approacher is a desktop app for B2B prospecting. It runs on your own computer, with your own connection, and you review what goes out. This server is a thin bridge to it: it only talks to the app on `127.0.0.1`. No data goes through any server of ours.
 
+[![approacher MCP server](https://glama.ai/mcp/servers/approacher-io/approacher-mcp/badges/score.svg)](https://glama.ai/mcp/servers/approacher-io/approacher-mcp)
+
 ## Tools
 
 | Tool | What it does |
@@ -36,6 +38,10 @@ Claude Desktop, Cursor and others (`mcpServers` config):
 ```
 
 The server finds the token and port the app saves in its data folder. To point it somewhere else, set `ABORDY_API_TOKEN` and `ABORDY_API_PORTA`.
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/approacher-io/approacher-mcp) lets you browse the tools, check the quality score and test the server in [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
 
 ## Security
 
