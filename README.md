@@ -15,6 +15,10 @@ approacher is a desktop app for B2B prospecting. It runs on your own computer, w
 | `listar_conversas` | Latest conversations where a contact replied |
 | `adicionar_contatos` | Saves contacts and optionally adds them to a campaign (the campaign keeps the app's limits and schedule) |
 
+## Skills
+
+Pair it with [linkedin-prospecting-skills](https://github.com/approacher-io/linkedin-prospecting-skills): four Claude Code skills (message writer, prospect list builder, reply triage, campaign checkup) that use these tools.
+
 ## Setup
 
 1. Install approacher (Windows, macOS or Linux) from [approacher.io](https://approacher.io/?o=mcp-github). There is a free trial.
